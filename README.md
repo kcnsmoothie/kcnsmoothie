@@ -43,7 +43,7 @@ Here are some ideas to get you started:
 |------|------|------|------|
 | 침해대응 인프라 설계 구축 및 대응 자동화 | 2025.05.01 ~ 2025.08.01 | [프로젝트 보고서](https://h08.gitbook.io/undefined) | [오픈 소스 기여](https://wazuh.com/blog/web-shell-attack-detection-with-wazuh/?highlight=egrep) |
 | 컨테이너 오케스트레이션 기술을 활용한 정보보안 문제 풀이 플랫폼 | 2025.05.26 ~ 2025.11.07 | 테스트용 Mock 아키텍쳐 구축 | K-디지털 챌린지 : NET 챌린지 캠프 시즌12 은상 |
-| 책췍(chaekchaek) | 2026.08 ~ | 백엔드 | K-디지털 챌린지 : NET 챌린지 캠프 시즌12 은상 |
+| 책췍(chaekchaek) | 2026.08 ~ | 백엔드 |  |
 
 ---
 
